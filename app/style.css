@@ -1,0 +1,263 @@
+@import "tailwindcss";
+:root {
+  --green: #164b38;
+  --red: #e73831;
+}
+body {
+  background: #fef6df;
+  color: var(--green);
+  font-family: "Nunito Variable", sans-serif;
+  font-weight: 650;
+}
+.wrap {
+  width: min(90%, 1190px);
+  margin: auto;
+}
+header {
+  height: 88px;
+}
+nav,
+footer {
+  font-weight: 850;
+}
+nav a:hover,
+footer a:hover {
+  text-decoration: underline;
+}
+.logo,
+h1,
+h2,
+h3,
+.btn,
+.ribbon,
+.pill,
+.step {
+  font-family: "Fredoka Variable", sans-serif;
+  font-weight: 600;
+  line-height: 1.05;
+}
+.logo {
+  font-size: 42px;
+  letter-spacing: -2px;
+  font-weight: 700;
+  transform: rotate(-4deg);
+}
+.logo i,
+em {
+  color: var(--red);
+  font-style: normal;
+}
+.btn,
+.pill {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  border-radius: 50px;
+  background: var(--red);
+  color: white;
+  padding: 18px 30px;
+  font-size: 21px;
+  box-shadow: 0 4px #b62320;
+  transition: transform 0.15s;
+}
+.small,
+.pill {
+  font-size: 17px;
+  padding: 13px 22px;
+  background: var(--green);
+  box-shadow: none;
+}
+button,
+summary {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn:hover,
+.pill:hover {
+  transform: translateY(-2px);
+}
+.hero {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  align-items: center;
+  padding: 34px 0 66px;
+}
+.hero img {
+  mask-image:
+    linear-gradient(to right, transparent, black 1%, black 99%, transparent),
+    linear-gradient(transparent, black 2%, black 98%, transparent);
+  mask-composite: intersect;
+}
+.eyebrow {
+  font-weight: 950;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  background: #e3efbe;
+  padding: 8px 15px;
+  border-radius: 24px;
+}
+h1 {
+  font-size: clamp(44px, 5vw, 72px);
+  letter-spacing: -0.035em;
+  margin-bottom: 24px;
+}
+.hero h1 {
+  font-size: clamp(46px, 5.85vw, 79px);
+  margin: 20px 0;
+  line-height: 0.99;
+}
+.hero p {
+  font-size: clamp(18px, 1.6vw, 22px);
+  max-width: 430px;
+  margin-bottom: 28px;
+  line-height: 1.45;
+}
+.ribbon {
+  background: #ffdc78;
+  padding: 32px 0;
+  font-size: 21px;
+  position: relative;
+}
+.ribbon:before,
+.ribbon:after {
+  content: "";
+  position: absolute;
+  inset: -10px 0 auto;
+  height: 20px;
+  background: radial-gradient(ellipse 20px 10px, #ffdc78 98%, transparent) 0
+    0/38px 20px;
+}
+.ribbon:after {
+  top: auto;
+  bottom: -10px;
+}
+.ribbon span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+.section {
+  padding: 64px 0;
+  min-height: 65vh;
+}
+h2 {
+  font-size: clamp(38px, 4vw, 60px);
+  letter-spacing: -0.03em;
+}
+h3 {
+  font-size: 25px;
+}
+article {
+  border-radius: 26px;
+  padding: 18px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+article p {
+  font-size: 15px;
+  margin-top: 6px;
+}
+.step {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-radius: 40px;
+  width: min(150px, 100%);
+  margin-top: 12px;
+  font-size: 20px;
+}
+.step button {
+  width: 44px;
+  height: 44px;
+  font-size: 26px;
+}
+.copy {
+  max-width: 680px;
+  font-size: 19px;
+}
+.copy p,
+.copy h3 {
+  margin: 24px auto;
+}
+.copy details {
+  text-align: left;
+  border-bottom: 1px solid #b2c5ae;
+  padding: 20px 0;
+}
+summary {
+  font-weight: 850;
+}
+footer {
+  padding: 48px 0 90px;
+  background: #e3efbe;
+  text-transform: capitalize;
+}
+@media (max-width: 767px) {
+  header {
+    height: 68px;
+  }
+  .logo {
+    font-size: 30px;
+  }
+  .small {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+  .hero {
+    grid-template-columns: 100%;
+    text-align: center;
+    padding: 28px 0 35px;
+    gap: 25px;
+  }
+  .hero img,
+  .hero p {
+    margin-inline: auto;
+    max-width: min(100%, 460px);
+  }
+  .hero h1 {
+    font-size: clamp(44px, 11.7vw, 65px);
+    margin: 14px 0;
+  }
+  .hero p {
+    margin-bottom: 18px;
+    font-size: 17px;
+  }
+  .eyebrow {
+    font-size: 11px;
+  }
+  .ribbon {
+    font-size: 16px;
+    padding: 20px 0;
+  }
+  .ribbon span {
+    gap: 5px;
+  }
+  .ribbon svg {
+    width: 19px;
+  }
+  .section {
+    padding: 40px 0;
+  }
+  h3 {
+    font-size: 20px;
+  }
+  .pill {
+    padding: 12px;
+    font-size: 15px;
+  }
+  article .text-6xl {
+    font-size: 48px;
+  }
+}
